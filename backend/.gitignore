@@ -1,0 +1,15 @@
+# Dependencies
+/node_modules
+
+# Hardhat temporary files
+/artifacts
+/cache
+/coverage
+/coverage.json
+/typechain-types
+
+# Environment variables
+.env
+
+# Log files
+*.log
